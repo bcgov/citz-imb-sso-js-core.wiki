@@ -32,6 +32,11 @@ A set of predefined claims which are not mandatory but recommended, to provide a
 
 The token payloads listed below were retrieved from the [Keycloak OIDC Playground] and decoded using [JWT].
 
+> [!NOTE]
+> Use `preferred_username` property as a unique identifier for the user.  
+> It is a combination of the user's guid or id and the identity provider.  
+> It is formatted like so `<guid>@<identity_provider>`.
+
 <br />
 
 ## Refresh Token
