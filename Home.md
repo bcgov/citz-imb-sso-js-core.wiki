@@ -9,3 +9,4 @@
 
 <!-- Reference Links -->
 [DevHub]: https://developer.gov.bc.ca/docs?filters%5Bowners%5D=group%3Adefault%2Fcitz-imb-common-code&filters%5Buser%5D=all
+[JWT Payloads]: https://github.com/bcgov/citz-imb-sso-js-core/wiki/JWT-Payloads
