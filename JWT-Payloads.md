@@ -9,20 +9,95 @@ A JWT consists of three parts, separated by dots, the `header`, `payload`, and `
 
 The payload is the part of the JWT where the claims are stored. The claims are encoded as a JSON object and typically contain information about the user and metadata about the token itself.
 
-#### `Registered Claims`: 
-A set of predefined claims which are not mandatory but recommended, to provide a set of useful, interoperable claims. 
+#### `Registered Claims`
+A set of predefined claims which are not mandatory but recommended, to provide a set of useful, interoperable claims.
 
 <details>
 <summary><code>Expand to see examples.</code></summary>
 
 <br />
 
-- `iss` (issuer): Identifies the principal that issued the JWT.
-- `sub` (subject): Identifies the principal that is the subject of the JWT.
-- `aud` (audience): Identifies the recipients that the JWT is intended for.
-- `exp` (expiration time): Identifies the expiration time on or after which the JWT must not be accepted for processing.
-- `iat` (issued at): Identifies the time at which the JWT was issued.
-- `jti` (JWT ID): Provides a unique identifier for the JWT.
+1. **iss (issuer)**:
+   - **Description**: Identifies the principal that issued the JWT.
+   - **Example**: `"iss": "https://dev.loginproxy.gov.bc.ca/auth/realms/standard"`
+
+2. **sub (subject)**:
+   - **Description**: Identifies the principal that is the subject of the JWT.
+   - **Example**: `"sub": "a7802c34d2x7a9e7ed15923550158@idir"`
+
+3. **aud (audience)**:
+   - **Description**: Identifies the recipients that the JWT is intended for.
+   - **Example**: `"aud": "test-client"`
+
+4. **exp (expiration time)**:
+   - **Description**: Identifies the expiration time on or after which the JWT must not be accepted for processing.
+   - **Example**: `"exp": 1721324725` (timestamp in seconds since the Unix epoch)
+
+5. **iat (issued at)**:
+   - **Description**: Identifies the time at which the JWT was issued.
+   - **Example**: `"iat": 1721324425` (timestamp in seconds since the Unix epoch)
+
+6. **jti (JWT ID)**:
+   - **Description**: Provides a unique identifier for the JWT.
+   - **Example**: `"jti": "863cab76-b5ae-4f75-b465-b6f2cbedca3a"`
+
+7. **auth_time (authentication time)**:
+   - **Description**: Identifies the time at which the authentication occurred.
+   - **Example**: `"auth_time": 1721324424` (timestamp in seconds since the Unix epoch)
+
+8. **nonce**:
+   - **Description**: A string value used to associate a client session with an ID token and to mitigate replay attacks.
+   - **Example**: `"nonce": "27762359-1ff0-4763-be13-bf7642bd77da"`
+
+9. **azp (authorized party)**:
+    - **Description**: Identifies the party to which the ID token was issued.
+    - **Example**: `"azp": "test-client"`
+
+10. **at_hash**:
+    - **Description**: Provides a hash of the access token. Used to validate the access token.
+    - **Example**: `"at_hash": "IXj1EcPkfxdNPk-dW9J_uA"`
+
+11. **scope**:
+    - **Description**: Describes the scope of the access token.
+    - **Example**: `"scope": "openid"`
+
+</details>
+
+#### `Private Claims`
+Custom claims created to share information between parties that agree on using them. They are specific to the application or system.
+
+<details>
+<summary><code>Expand to see examples.</code></summary>
+
+<br />
+
+1. **idir_user_guid**:
+   - **Description**: A unique identifier for the user in IDIR.
+   - **Example**: `"idir_user_guid": "A7802C3X72784EFA9E7ED36023770152"`
+
+2. **idir_username**:
+   - **Description**: The username of the user in IDIR.
+   - **Example**: `"idir_username": "JOHNDOE"`
+
+3. **bceid_user_guid**:
+   - **Description**: A unique identifier for the user in BCeID.
+   - **Example**: `"bceid_user_guid": "041351H8614B41658C0E2452772028CZ"`
+
+4. **bceid_username**:
+   - **Description**: The username of the user in BCeID.
+   - **Example**: `"bceid_username": "johndoe"`
+
+5. **github_username**:
+   - **Description**: The username of the user on GitHub.
+   - **Example**: `"github_username": "JohnDoe"`
+
+6. **github_id**:
+   - **Description**: A unique identifier for the user on GitHub.
+   - **Example**: `"github_id": "46311576"`
+
+7. **orgs**:
+   - **Description**: Organizations the user is part of on GitHub.
+   - **Example**: `"orgs": "bcgov BCDevOps"`
 
 </details>
 
