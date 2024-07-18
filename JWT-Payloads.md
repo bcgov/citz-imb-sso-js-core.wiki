@@ -1,5 +1,3 @@
-# JWT Payloads
-
 Tokens are retrieved from the [Keycloak OIDC Playground] and are decoded using [JWT].
 
 <br />
