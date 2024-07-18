@@ -91,7 +91,8 @@ type DecodedAccessIDTokenPayload = {
   azp: string;
   nonce: string;
   session_state: string;
-  scope: string;
+  scope: string; // Included in access token but not id token.
+  at_hash: string; // Included in id token but not access token.
   sid: string;
   idir_user_guid: string;
   identity_provider: string;
@@ -134,7 +135,8 @@ type DecodedAccessIDTokenPayload = {
   azp: string;
   nonce: string;
   session_state: string;
-  scope: string;
+  scope: string; // Included in access token but not id token.
+  at_hash: string; // Included in id token but not access token.
   sid: string;
   idir_user_guid: string;
   user_principal_name: string;
@@ -178,7 +180,8 @@ type DecodedAccessIDTokenPayload = {
   azp: string;
   nonce: string;
   session_state: string;
-  scope: string;
+  scope: string; // Included in access token but not id token.
+  at_hash: string; // Included in id token but not access token.
   sid: string;
   bceid_user_guid: string;
   identity_provider: string;
@@ -223,7 +226,8 @@ type DecodedAccessIDTokenPayload = {
   azp: string;
   nonce: string;
   session_state: string;
-  scope: string;
+  scope: string; // Included in access token but not id token.
+  at_hash: string; // Included in id token but not access token.
   sid: string;
   identity_provider: string;
   org_verified: string;
