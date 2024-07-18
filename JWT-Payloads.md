@@ -242,6 +242,8 @@ type DecodedAccessIDTokenPayload = {
 
 The only differences between this and IDIR is the substitution of the `idir_user_guid` property for `bceid_user_guid`, as well as the `idir_username` property for `bceid_username`.
 
+There is also the addition of `bceid_business_name?: string;` property only for `bceidbusiness`.
+
 ```TypeScript
 type DecodedAccessIDTokenPayload = {
   exp: number;
