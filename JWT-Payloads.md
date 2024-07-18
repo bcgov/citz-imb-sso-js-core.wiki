@@ -13,7 +13,9 @@ The payload is the part of the JWT where the claims are stored. The claims are e
 A set of predefined claims which are not mandatory but recommended, to provide a set of useful, interoperable claims. 
 
 <details>
-<summary>Expand to see examples.</summary>
+<summary><code>Expand to see examples.</code></summary>
+
+<br />
 
 - `iss` (issuer): Identifies the principal that issued the JWT.
 - `sub` (subject): Identifies the principal that is the subject of the JWT.
