@@ -1,4 +1,34 @@
-Tokens are retrieved from the [Keycloak OIDC Playground] and are decoded using [JWT].
+<details>
+<summary><code>Expand to see "What is a JWT?"</code></summary>
+
+<br />
+
+A JSON Web Token (JWT) is a compact, URL-safe means of representing claims to be transferred between two parties. The claims in a JWT are encoded as a JSON object that is used as the payload of a JSON Web Signature (JWS) structure or as the plaintext of a JSON Web Encryption (JWE) structure, enabling the claims to be digitally signed or integrity-protected with a Message Authentication Code (MAC) and/or encrypted.
+
+A JWT consists of three parts, separated by dots, the `header`, `payload`, and `signature`.
+
+The payload is the part of the JWT where the claims are stored. The claims are encoded as a JSON object and typically contain information about the user and metadata about the token itself.
+
+#### `Registered Claims`: 
+A set of predefined claims which are not mandatory but recommended, to provide a set of useful, interoperable claims. 
+
+<details>
+<summary>Expand to see examples.</summary>
+
+- `iss` (issuer): Identifies the principal that issued the JWT.
+- `sub` (subject): Identifies the principal that is the subject of the JWT.
+- `aud` (audience): Identifies the recipients that the JWT is intended for.
+- `exp` (expiration time): Identifies the expiration time on or after which the JWT must not be accepted for processing.
+- `iat` (issued at): Identifies the time at which the JWT was issued.
+- `jti` (JWT ID): Provides a unique identifier for the JWT.
+
+</details>
+
+</details>
+
+<br />
+
+The token payloads listed below were retrieved from the [Keycloak OIDC Playground] and decoded using [JWT].
 
 <br />
 
@@ -7,7 +37,7 @@ Tokens are retrieved from the [Keycloak OIDC Playground] and are decoded using [
 The decoded refresh token is identical between identity providers.
 
 <details>
-<summary>Expand to display decoded refresh token types.</summary>
+<summary><code>Expand to display decoded refresh token types.</code></summary>
 
 ### Decoded Refresh Token JWT Payload
 
@@ -37,7 +67,7 @@ type DecodedRefreshTokenPayload = {
 **Identity Provider Hint**: `idir`
 
 <details>
-<summary>Expand to display decoded IDIR JWT types.</summary>
+<summary><code>Expand to display decoded IDIR JWT types.</code></summary>
 
 ### Decoded Access or ID Token JWT Payload
 
@@ -78,7 +108,7 @@ type DecodedAccessIDTokenPayload = {
 **Identity Provider Hint**: `azureidir`
 
 <details>
-<summary>Expand to display decoded Azure IDIR JWT types.</summary>
+<summary><code>Expand to display decoded Azure IDIR JWT types.</code></summary>
 
 ### Decoded Access or ID Token JWT Payload
 
@@ -122,7 +152,7 @@ type DecodedAccessIDTokenPayload = {
 **Identity Provider Hints**: `bceidbasic`, `bceidbusiness`, or `bceidboth`
 
 <details>
-<summary>Expand to display decoded BCeID JWT types.</summary>
+<summary><code>Expand to display decoded BCeID JWT types.</code></summary>
 
 ### Decoded Access or ID Token JWT Payload
 
@@ -165,7 +195,7 @@ type DecodedAccessIDTokenPayload = {
 **Identity Provider Hint**: `githubbcgov`
 
 <details>
-<summary>Expand to display decoded GitHub JWT types.</summary>
+<summary><code>Expand to display decoded GitHub JWT types.</code></summary>
 
 ### Decoded Access or ID Token JWT Payload
 
