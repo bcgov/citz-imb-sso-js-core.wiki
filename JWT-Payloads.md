@@ -338,7 +338,7 @@ The differences between this and IDIR is the removal of the following properties
 
 There is also the addition of `pres_req_conf_id` and `vc_presented_attributes` properties.
 
-As part of the `pres_req_conf_id`: `verified-person-bcpc-dev`, `vc_presented_attributes` where `family_name` and `given_names`. Given names are first and middle names separated by space.
+As part of the `pres_req_conf_id`: `verified-person-bcpc-dev`, `vc_presented_attributes` were `family_name` and `given_names`. Given names are first and middle names separated by space. Values were in uppercase.
 
 ```TypeScript
 type DecodedAccessIDTokenPayload = {
