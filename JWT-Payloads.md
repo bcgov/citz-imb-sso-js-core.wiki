@@ -359,7 +359,7 @@ type DecodedAccessIDTokenPayload = {
   identity_provider: string;
   pres_req_conf_id: string;
   email_verified: boolean;
-  vc_presented_attributes: string;
+  vc_presented_attributes: string; // JSON stringified object
   preferred_username: string;
 };
 ```
